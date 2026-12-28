@@ -74,7 +74,7 @@ sosc-challenge-2/
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/meghanapatgar/sosc-challenge-2.git
+git clone https://github.com/meghanapatgar30/sosc-challenge-2.git
 cd sosc-challenge-2
 ```
 
